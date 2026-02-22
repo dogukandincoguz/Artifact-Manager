@@ -1,0 +1,9 @@
+# Ignore everything by default
+*
+
+# Track only source and documentation files
+!*.h
+!*.cpp
+!README.md
+!sample_input.txt
+!.gitignore
